@@ -1,13 +1,13 @@
 {
   "seed": 42,
-  "full_predictor_count_legacy": 116,
-  "pretreatment_fold_local_count": 95,
-  "pretreatment_direct_count": 81,
+  "full_predictor_count_legacy": 114,
+  "pretreatment_fold_local_count": 93,
+  "pretreatment_direct_count": 79,
   "physical_pool_count": 49,
   "univariate_sig_p05_count": 18,
   "optimal_k": 6,
-  "compression_vs_pre95_pct": 93.68,
-  "compression_vs_legacy116_pct": 94.83,
+  "compression_vs_pre95_pct": 93.55,
+  "compression_vs_legacy116_pct": 94.74,
   "selected_features": [
     "pdl1_ihc_tps_percent",
     "metab_4_hydroxy_butanone_log2",

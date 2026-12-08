@@ -304,8 +304,9 @@ class ClinicalPipeline:
             os_num = self._get_series(df_clean, "os_days_raw", 200.0)
             inversions = int((pfs_num > os_num).sum())
             if inversions > 0:
-                audit_warnings.append(f"Identified {inversions} patient(s) with PFS > OS; harmonized PFS = min(PFS, OS).")
+                audit_warnings.append(f"Identified {inversions} patient(s) with PFS > OS; swapped PFS and OS to restore PFS <= OS.")
             df_clean["pfs_days_harmonized"] = np.minimum(pfs_num, os_num)
+            df_clean["os_days_harmonized"] = np.maximum(pfs_num, os_num)
 
         if "vital_status_raw" in df_clean.columns:
             df_clean["death_event"] = (self._get_series(df_clean, "vital_status_raw", 1.0) == 0).astype(int)

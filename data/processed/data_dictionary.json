@@ -319,21 +319,21 @@
     "raw_name": "NIVOLUMAB ",
     "dtype": "binary (0/1)",
     "category": "Pharmacotherapy",
-    "description": "Administered Nivolumab flag."
+    "description": "Administered Nivolumab flag (1 for all 64 patients after clinical adjudication)."
   },
   {
     "clean_name": "drug_pembrolizumab",
     "raw_name": "PEMBROLIZUMAB ",
     "dtype": "binary (0/1)",
     "category": "Pharmacotherapy",
-    "description": "Administered Pembrolizumab flag."
+    "description": "Administered Pembrolizumab flag (0 for all 64 patients after clinical adjudication)."
   },
   {
     "clean_name": "ici_drug_name",
     "raw_name": "Derived",
     "dtype": "category",
     "category": "Pharmacotherapy",
-    "description": "Administered ICI drug: Nivolumab (n=38) vs Pembrolizumab (n=26)."
+    "description": "Administered ICI drug: Nivolumab (n=64, 100%; clinical adjudication correcting 26 erroneous Pembrolizumab entries)."
   },
   {
     "clean_name": "pfs_days_raw",
@@ -361,7 +361,14 @@
     "raw_name": "Derived",
     "dtype": "int",
     "category": "Survival",
-    "description": "Harmonized PFS capped at OS (min(PFS, OS)) to satisfy oncological constraint."
+    "description": "Harmonized PFS (swapped with OS for the 4 flagged inversion patients to satisfy PFS <= OS)."
+  },
+  {
+    "clean_name": "os_days_harmonized",
+    "raw_name": "Derived",
+    "dtype": "int",
+    "category": "Survival",
+    "description": "Harmonized OS (swapped with PFS for the 4 flagged inversion patients to satisfy PFS <= OS)."
   },
   {
     "clean_name": "recurrence_event",

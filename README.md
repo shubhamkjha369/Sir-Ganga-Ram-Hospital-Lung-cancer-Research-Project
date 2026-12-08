@@ -1,9 +1,9 @@
 # SGRH Lung Cancer Immunotherapy (ICI) Research & Clinical Decision Support System
 
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit App](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)](https://sgrh-lung-cancer-predictor.streamlit.app/)
-![Docker Container](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Streamlit App](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Docker Container](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![Access: Private](https://img.shields.io/badge/Access-Private_%2F_All_Rights_Reserved-red.svg)](#)
 [![Format: Strict Excel](https://img.shields.io/badge/Format-Strict_Excel_.xlsx-217346?logo=microsoftexcel&logoColor=white)](#strict-data-deliverable-policy)
 
 Comprehensive translational oncology research and production AI clinical decision support system analyzing multi-omic biomarkers, clinical dynamics, and therapeutic outcomes for advanced non-small cell lung cancer (NSCLC) patients treated with Immune Checkpoint Inhibitor (ICI) therapy at Sir Ganga Ram Hospital (SGRH).
@@ -108,7 +108,6 @@ SGRH-Lung Cancer/
 ├── .dockerignore                                      # Docker build exclusions
 ├── .gitignore                                         # Git tracking ignore rules
 ├── Dockerfile                                         # Multi-stage Python 3.11-slim container definition
-├── LICENSE                                            # MIT Open Source License
 ├── README.md                                          # Master documentation and research report
 ├── app.py                                             # Streamlit interactive clinical decision support app
 ├── docker-compose.yml                                 # Docker Compose orchestration service

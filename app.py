@@ -655,7 +655,7 @@ with tab4:
     vm_audit = pipeline.metadata.get('validation_metrics', {})
     audit_checks = [
         {"Check": "Header Hygiene", "Status": "PASS", "Detail": "Fuzzy matched all variant clinical headers into canonical snake_case"},
-        {"Check": "PFS > OS Inversion Check", "Status": "RESOLVED" if audit_warnings else "PASS", "Detail": "Harmonized PFS = min(PFS, OS) for inverted survival times"},
+        {"Check": "PFS > OS Inversion Check", "Status": "RESOLVED" if audit_warnings else "PASS", "Detail": "Swapped PFS and OS for inverted survival times (PFS <= OS)"},
         {"Check": "BMI Discrepancy Rectification", "Status": "PASS", "Detail": "Recalculated true clinical BMI: weight / (height/100)^2"},
         {"Check": "Diet Survey Harmonization", "Status": "PASS", "Detail": "Resolved simultaneous vegetarian + non-vegetarian checkbox conflicts"},
         {"Check": "Zero Target / Post / Detrend Leakage", "Status": "ENFORCED", "Detail": "Strictly 6 baseline analytes (ML) & 6 baseline Cox covariates; post-C1 labs, response_binary, _detrended residuals, and sample_id purged"},
